@@ -1,5 +1,7 @@
 # Subscription Business Dashboard
 
+[![tests](https://github.com/moonlit-data/saas-subscription-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/moonlit-data/saas-subscription-dashboard/actions/workflows/tests.yml)
+
 **SQL (DuckDB) · Python · window functions · cohort analysis · interactive dashboard · Power BI model**
 
 Monthly recurring revenue, retention and churn for a B2B software company over three years, from raw
@@ -109,6 +111,9 @@ python src/build_dashboard.py
 python src/export_powerbi.py
 python -m pytest
 ```
+
+On every push, [GitHub Actions](.github/workflows/tests.yml) does the same on a clean machine and fails if any
+published number in `results/` changes.
 
 ## Limitations
 
